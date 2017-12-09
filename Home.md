@@ -34,13 +34,19 @@ greeting
 
 Enter Debug Mode
 > python ShoppingBot.py --debug
-## List of Available Products
+## List of Available Products (Common groceries can be found at store.)
 
 "sushi" -> "california roll sushi"
+
 "alaskan cod" -> "mulit grain alaskan cod"
-"apples" -> "organic honeycrisp apples"
+
+"apple" -> "organic honeycrisp apple"
+
 "lemons" -> "organic lemons"
+
 "chicharrones" -> "hot n spicy chicharrones"
+
+"trouts" -> "smoked rainbow trout"
 
 ## Synonyms Data Preparation and Matching
 1. Preprocess the given items (https://www.instacart.com/datasets/grocery-shopping-2017)
