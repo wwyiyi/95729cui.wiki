@@ -1,12 +1,33 @@
 # Shopping Bot CUI
+## Overview 
+A shopping CUI that allows the user adding/removing items toward a shopping cart, reviewing and checking out shopping cart. 
+## Features
+
+* Add certain amount of items to shopping cart.
+* Remove certain amount of items from shopping cart.
+* List current status of the shopping cart.
+* checkout items from shopping cart.
+* Debug Mode
+
 ## Dependencies (Python packages)
 > sudo pip install apiai
 
 > sudo pip install termcolor
 ## Running example 
 start the program 
-> python main.py
-
+> python ShoppingBot.py
+add to cart
+> add two apples
+remove from cart
+> delete two apples
+list status
+> show me the cart
+checkout 
+> that's it, check out!
+greeting
+> What's up 
+Enter Debug Mode
+> python ShoppingBot.py --debug
 ## List of Available Products
 
 ## Synonyms Data Preparation and Matching
@@ -14,4 +35,16 @@ start the program
 ## Logic flow 
 ### checkout and greetings
 ![](https://github.com/wwyiyi/95729cui/blob/master/images/1.png)
-![](https://github.com/wwyiyi/95729cui/blob/master/images/2.png)
+### adding and remove items
+![](https://github.com/wwyiyi/95729cui/blob/master/images/3.png)
+## Dialog Flow
+### List of Intents
+* addToCart
+* checkOut
+* greeting
+* itemCount
+* removeFromCart
+### List of Entities
+* apples
+* pear
+* and many more 
