@@ -35,7 +35,7 @@ greeting
 Enter Debug Mode
 > python ShoppingBot.py --debug
 ## List of Available Products (Common groceries can be found at store.)
-### Our database contains around 2000 items, some of them are less commonly seen, here are some common ones.
+### Our database contains around 2000 items, some of them are less commonly seen, here are some common ones.The full list of items is in Grocery/prices.txt
 "sushi" -> "california roll sushi"
 
 "alaskan cod" -> "mulit grain alaskan cod"
